@@ -19,6 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "MiBand Navigator"
+rootProject.name = "NavBridge"
 include(":app")
- 
